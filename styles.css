@@ -1,0 +1,538 @@
+/* Solara Systems - Solar Panel Installer Landing Page */
+
+:root {
+    --sunny-yellow: #FFEB3B;
+    --dark-blue: #0D47A1;
+    --sky-blue: #29B6F6;
+    --green: #4CAF50;
+    --white: #FFFFFF;
+    --light-gray: #F8F9FA;
+    --dark-gray: #6C757D;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--dark-blue);
+    background-color: var(--sunny-yellow);
+}
+
+/* Top Bar */
+.top-bar {
+    background-color: var(--dark-blue);
+    color: var(--white);
+    padding: 8px 0;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.top-bar-text {
+    color: var(--white);
+}
+
+/* Header */
+.header {
+    background-color: var(--white);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-brand {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--dark-blue) !important;
+    text-decoration: none;
+}
+
+.home-icon {
+    color: var(--sunny-yellow);
+    margin-right: 10px;
+    font-size: 28px;
+}
+
+.brand-text {
+    color: var(--dark-blue);
+}
+
+.navbar-nav .nav-link {
+    color: var(--dark-blue) !important;
+    font-weight: 500;
+    margin: 0 15px;
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--sky-blue) !important;
+}
+
+/* Hero Section */
+.hero {
+    padding: 80px 0;
+    background: linear-gradient(135deg, var(--sunny-yellow) 0%, #FFF59D 100%);
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: var(--dark-blue);
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-subtitle {
+    font-size: 1.25rem;
+    color: var(--dark-blue);
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+.hero-image img {
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--sky-blue);
+    border-color: var(--sky-blue);
+    padding: 12px 30px;
+    font-weight: 600;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: var(--dark-blue);
+    border-color: var(--dark-blue);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.btn-success {
+    background-color: var(--green);
+    border-color: var(--green);
+    padding: 10px 25px;
+    font-weight: 600;
+    border-radius: 50px;
+}
+
+.btn-success:hover {
+    background-color: #45a049;
+    border-color: #45a049;
+    transform: translateY(-2px);
+}
+
+/* Section Titles */
+.section-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: var(--dark-blue);
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+/* Calculator Section */
+.calculator-section {
+    padding: 80px 0;
+    background-color: var(--white);
+}
+
+.calculator-card {
+    background: linear-gradient(135deg, var(--light-gray) 0%, var(--white) 100%);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    border: 2px solid var(--sky-blue);
+}
+
+.form-label {
+    font-weight: 600;
+    color: var(--dark-blue);
+    margin-bottom: 8px;
+}
+
+.form-control, .form-select {
+    border: 2px solid #E0E0E0;
+    border-radius: 10px;
+    padding: 12px 15px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--sky-blue);
+    box-shadow: 0 0 0 0.2rem rgba(41, 182, 246, 0.25);
+}
+
+.results {
+    background-color: var(--light-gray);
+    padding: 30px;
+    border-radius: 15px;
+    border: 2px solid var(--green);
+}
+
+.result-item h3 {
+    color: var(--green);
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.result-item p {
+    color: var(--dark-blue);
+    font-weight: 600;
+    margin: 0;
+}
+
+/* Roof Qualification */
+.roof-qualification {
+    padding: 80px 0;
+    background: linear-gradient(135deg, var(--sky-blue) 0%, #81D4FA 100%);
+}
+
+.qualification-card {
+    background-color: var(--white);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.qualification-result {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: var(--light-gray);
+    border-radius: 15px;
+    color: var(--dark-blue);
+}
+
+.qualification-result i {
+    color: var(--sky-blue);
+}
+
+/* Process Section */
+.process-section {
+    padding: 80px 0;
+    background-color: var(--white);
+}
+
+.process-step {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: var(--light-gray);
+    border-radius: 15px;
+    height: 100%;
+    transition: transform 0.3s ease;
+}
+
+.process-step:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.step-number {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, var(--sky-blue), var(--green));
+    color: var(--white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0 auto 20px;
+}
+
+.process-step h4 {
+    color: var(--dark-blue);
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.process-step p {
+    color: var(--dark-gray);
+    margin: 0;
+}
+
+/* Financing Section */
+.financing-section {
+    padding: 80px 0;
+    background: linear-gradient(135deg, var(--green) 0%, #66BB6A 100%);
+}
+
+.financing-card {
+    background-color: var(--white);
+    padding: 40px 30px;
+    border-radius: 20px;
+    text-align: center;
+    height: 100%;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.financing-card:hover {
+    transform: translateY(-5px);
+}
+
+.financing-card i {
+    color: var(--green);
+    margin-bottom: 20px;
+}
+
+.financing-card h4 {
+    color: var(--dark-blue);
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.financing-card p {
+    color: var(--dark-gray);
+    margin-bottom: 20px;
+}
+
+.financing-card ul {
+    list-style: none;
+    padding: 0;
+}
+
+.financing-card li {
+    color: var(--dark-blue);
+    margin-bottom: 8px;
+    position: relative;
+    padding-left: 20px;
+}
+
+.financing-card li:before {
+    content: "✓";
+    color: var(--green);
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+/* Testimonials Section */
+.testimonials-section {
+    padding: 80px 0;
+    background-color: var(--white);
+}
+
+.testimonial-card {
+    background-color: var(--light-gray);
+    padding: 30px;
+    border-radius: 15px;
+    height: 100%;
+    border-left: 5px solid var(--sky-blue);
+}
+
+.testimonial-content {
+    margin-bottom: 20px;
+}
+
+.testimonial-content p {
+    font-style: italic;
+    color: var(--dark-blue);
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+.testimonial-author h5 {
+    color: var(--dark-blue);
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.testimonial-author p {
+    color: var(--dark-gray);
+    margin-bottom: 10px;
+}
+
+.savings-highlight {
+    background-color: var(--green);
+    color: var(--white);
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+/* FAQ Section */
+.faq-section {
+    padding: 80px 0;
+    background: linear-gradient(135deg, var(--light-gray) 0%, var(--white) 100%);
+}
+
+.accordion-item {
+    border: none;
+    margin-bottom: 15px;
+    border-radius: 10px !important;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.accordion-button {
+    background-color: var(--white);
+    color: var(--dark-blue);
+    font-weight: 600;
+    border: none;
+    padding: 20px;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: var(--sky-blue);
+    color: var(--white);
+    box-shadow: none;
+}
+
+.accordion-button:focus {
+    box-shadow: 0 0 0 0.25rem rgba(41, 182, 246, 0.25);
+}
+
+.accordion-body {
+    background-color: var(--light-gray);
+    color: var(--dark-blue);
+    padding: 20px;
+}
+
+/* Footer */
+.footer {
+    background-color: var(--dark-blue);
+    color: var(--white);
+    padding: 60px 0 20px;
+}
+
+.footer h5, .footer h6 {
+    color: var(--sunny-yellow);
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.footer a {
+    color: var(--white);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer a:hover {
+    color: var(--sky-blue);
+}
+
+.footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer li {
+    margin-bottom: 8px;
+}
+
+.footer p {
+    margin-bottom: 10px;
+}
+
+.footer i {
+    color: var(--sky-blue);
+    margin-right: 10px;
+    width: 20px;
+}
+
+.copyright-link {
+    color: var(--sunny-yellow) !important;
+    font-weight: bold;
+    text-decoration: underline;
+    transition: all 0.3s ease;
+    padding: 2px 6px;
+    border-radius: 4px;
+    background-color: rgba(255, 235, 59, 0.2);
+}
+
+.copyright-link:hover {
+    color: var(--white) !important;
+    background-color: var(--sunny-yellow);
+    text-decoration: none;
+    transform: scale(1.05);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .calculator-card, .qualification-card {
+        padding: 30px 20px;
+    }
+    
+    .hero {
+        padding: 60px 0;
+    }
+    
+    .process-section, .financing-section, .testimonials-section, .faq-section {
+        padding: 60px 0;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .btn-lg {
+        padding: 10px 25px;
+        font-size: 16px;
+    }
+    
+    .calculator-card, .qualification-card {
+        padding: 20px 15px;
+    }
+}
+
+/* Animation Classes */
+.fade-in {
+    animation: fadeIn 0.6s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--light-gray);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--sky-blue);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--dark-blue);
+}
